@@ -20,6 +20,9 @@
     },
     {
       "path": "./api/products"
+    },
+    {
+      "path": "./frontend"
     }
   ]
 }

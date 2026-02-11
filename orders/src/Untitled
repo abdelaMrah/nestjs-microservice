@@ -1,0 +1,1 @@
+nx g @nx/react:app frontend --bundler=vite
