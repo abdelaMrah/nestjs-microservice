@@ -2,5 +2,24 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./api/gateway-e2e"
+    },
+    {
+      "path": "./api/gateway"
+    },
+    {
+      "path": "./orders-e2e"
+    },
+    {
+      "path": "./orders"
+    },
+    {
+      "path": "./api/products-e2e"
+    },
+    {
+      "path": "./api/products"
+    }
+  ]
 }
